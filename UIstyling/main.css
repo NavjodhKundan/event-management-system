@@ -1,0 +1,128 @@
+/* 
+    Author: Navjodh Singh Kundan, T00731715
+    This css file designs the login and signup page.
+*/
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+.loginSignup {
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: linear-gradient(135deg, #6a11cb, #2DF2B3);
+}
+
+.container {
+    position: relative;
+    width: 400px;
+    height: 500px;
+    overflow: hidden;
+    border-radius: 20px;
+    background: #fff;
+    box-shadow: 0 0 30px rgba(0,0,0,0.2);
+}
+
+.form-container {
+    display: flex;
+    width: 200%;
+    height: 100%;
+    transition: transform 0.36s ease-in-out;
+}
+
+.form-box {
+    width: 50%;
+    padding: 40px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.form-container h2 {
+    text-align: center;
+    margin-bottom: 20px;
+    color: #333;
+}
+
+.input-box input {
+    width: 100%;
+    padding: 10px;
+    border: none;
+    border-bottom: 2px solid #ccc;
+    outline: none;
+    font-size: 16px;
+    transition: 0.3s;
+}
+
+.input-box input:focus {
+    border-color: #2575fc;
+}
+
+.input-box label {
+    top: 10px;
+    left: 0;
+    color: #aaa;
+    transition: 0.3s;
+    pointer-events: none;
+}
+
+.input-box input:focus + label,
+.input-box input:valid + label {
+    top: -15px;
+    font-size: 12px;
+    color: #2575fc;
+}
+
+.roles {
+    width: 100%;
+    margin-top: 10px;
+    margin-bottom: 10px;
+    padding: 10px;
+    border: none;
+    border-bottom: 2px solid #ccc;
+    outline: none;
+    font-size: 16px;
+    transition: 0.3s;
+}
+.btn {
+    width: 100%;
+    padding: 10px;
+    background: #2575fc;
+    border: none;
+    border-radius: 25px;
+    color: white;
+    font-size: 16px;
+    cursor: pointer;
+    transition: 0.3s;
+    margin-top: 10px;
+    margin-bottom: 15px;
+}
+
+.btn:hover {
+    background: #1b5dd1;
+}
+
+.container p {
+    text-align: center;
+    
+    color: #555;
+}
+
+.container a {
+    color: #2575fc;
+    text-decoration: none;
+    font-weight: 500;
+}
+
+.container a:hover {
+    text-decoration: underline;
+}
+
+.container.signup-mode .form-container {
+    transform: translateX(-50%);
+}
